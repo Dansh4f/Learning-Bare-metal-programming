@@ -1,0 +1,14 @@
+*.o
+*.d
+*.su
+*.cyclo
+*.list
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+.vscode/
+*.tmp
+*.bak
